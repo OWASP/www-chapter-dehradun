@@ -1,0 +1,23 @@
+leaders:
+  - name: Gautam Kumar
+    email: gautam.kumar@owasp.org
+    github: gautam-hacxie
+  - name: Brajesh Kumar
+    email: brajesh.kumar@owasp.org
+location:
+  country: India
+  country_code: IN
+  region: Uttarakhand
+  city: Dehradun
+  latitude: 30.3255646
+  longitude: 78.0436813
+name: OWASP Dehradun
+repositories:
+  - name: www-chapter-dehradun
+    url: https://github.com/OWASP/www-chapter-dehradun
+    description: OWASP Foundation web repository
+tags:
+  - owasp-dehradun
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-dehradun
