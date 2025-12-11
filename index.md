@@ -14,7 +14,7 @@ meetup-group:
 ## Welcome
 <h2>OWASP Dehradun</h2>
 
-The OWASP (Open Web Application Security Project) Dehradun Chapter is a local extension of the global non-profit organization dedicated to improving the security of software. Established in Dehradun, our chapter aims to foster a vibrant community of security enthusiasts, professionals, and developers who are passionate about web application security.
+The OWASP (Open Worldwide Application Security Project) Dehradun Chapter is a local extension of the global non-profit organization dedicated to improving the security of software. Established in Dehradun, our chapter aims to foster a vibrant community of security enthusiasts, professionals, and developers who are passionate about web application security.
 
 Our Mission
 The primary mission of the OWASP Dehradun Chapter is to promote a better understanding of web application security within the local community.We strive to:
